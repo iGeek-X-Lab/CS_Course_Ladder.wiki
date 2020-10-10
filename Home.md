@@ -13,3 +13,4 @@ Welcome to the CS_Course_Ladder wiki!
 * [CS 400 Level Course Details](https://github.com/iGeek-X-Lab/CS_Course_Ladder/wiki/CS-400-Level-Course-Details)
 
 ### Developer Center
+* [Developer Resources](https://github.com/iGeek-X-Lab/CS_Course_Ladder/wiki/Developer-Resources)
