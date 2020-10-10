@@ -3,7 +3,7 @@
 ## Friday Oct 9, 2020
 Gather CS Courses Details:
 ### CS 100 Level
-   * Kevin
+   * 101, 174, 175 - Kevin
 ### CS 200 Level 
    * 201, 204, 206, 210, 229 - Yuxi
    * 250, 272, 274, 275, 291 - Vivian
@@ -11,7 +11,7 @@ Gather CS Courses Details:
 ### CS 300 Level
    * 300, 301, 302, 304, 307 - Dulong
    * 308, 312, 313, 325, 328 - Ze Hui
-   * 331, 333, 340, 350, 355 - Vivian
+   * 331, 333, 340, 350, 355 - ?
    * 361, 366, 379, 382, 391 - ?
    * 396, 397, 398, 399 - ?
 ### CS 400 Level
