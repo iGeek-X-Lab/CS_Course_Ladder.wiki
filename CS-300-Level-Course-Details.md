@@ -10,12 +10,34 @@ Each of the courses should include the following at minimum:
 * And more.. not complete yet
 
 ### CMPUT 312
-**Course Title**: Introduction to Robotics and Mechatronics <br>
-**Prerequisite courses**: CMPUT 275, CMPUT 340 or CMPUT 418. Students having CMPUT 174, 175, 201, 204 may seek individual approval by instructor. <br>
-**Corequisite courses**: CMPUT 340 may be taken concurrently <br>
-**Overview**: Algorithms and software paradigms for robot programming; mathematical modeling of robot arms and rovers including kinematics, and an introduction to dynamics and control; sensors, motors and their modeling; basics of image processing and machine vision; vision-guided motion control <br>
-**Previous textbook(s)**: Robotics, Vision and Control by Peter Corke <br>
-**Syllabus**: [syllabus](http://ugweb.cs.ualberta.ca/~vis/courses/robotics/)<br>
+**Course Title**: Introduction to Robotics and Mechatronics
+
+**Prerequisite courses**: CMPUT 275, CMPUT 340 or CMPUT 418. Students having CMPUT 174, 175, 201, 204 may seek individual approval by instructor.
+
+**Co-requisite courses**: CMPUT 340 may be taken concurrently
+
+**Overview**: Algorithms and software paradigms for robot programming; mathematical modeling of robot arms and rovers including kinematics, and an introduction to dynamics and control; sensors, motors and their modeling; basics of image processing and machine vision; vision-guided motion control
+
+**Previous textbook(s)**: Robotics, Vision and Control by Peter Corke
+
+**Syllabus**: [syllabus](http://ugweb.cs.ualberta.ca/~vis/courses/robotics/)
+
 **Recent Professors**: 
    * [Martin Jagersand](http://ugweb.cs.ualberta.ca/~vis/courses/robotics/)
+
+### CMPUT 313
+**Course Title**: Computer Networks
+
+**Prerequisite courses**: CMPUT 201 and 204 or 275; one of CMPUT 229, E E 380 or ECE 212 and STAT 252 or 266
+
+**Co-requisite courses**: None
+
+**Overview**: Introduction to computer communication networks. Digital transmission of data, audio and video content. The OSI reference model. Protocols for error and flow control. Medium access protocols. Routing and congestion control. Internet architecture and protocols. Recent advances in networking
+
+**Previous textbook(s)**:
+
+**Syllabus**:
+
+**Recent Professors**: 
+   * [Ehab Elmallah](https://webdocs.cs.ualberta.ca/~ehab/)
 
