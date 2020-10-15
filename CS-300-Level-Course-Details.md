@@ -20,7 +20,8 @@ Each of the courses should include the following at minimum:
 
 **Previous textbook(s)**: Robotics, Vision and Control by Peter Corke
 
-**Syllabus**: [syllabus](http://ugweb.cs.ualberta.ca/~vis/courses/robotics/)
+**Syllabus**: 
+   * [Fall 2019](http://ugweb.cs.ualberta.ca/~vis/courses/robotics/)
 
 **Recent Professors**: 
    * [Martin Jagersand](http://ugweb.cs.ualberta.ca/~vis/courses/robotics/)
@@ -41,3 +42,19 @@ Each of the courses should include the following at minimum:
 **Recent Professors**: 
    * [Ehab Elmallah](https://webdocs.cs.ualberta.ca/~ehab/)
 
+### CMPUT 325
+**Course Title**: Non-Procedural Programming Languages
+
+**Prerequisite courses**: CMPUT 201 and 204 or 275; one of CMPUT 229, E E 380 or ECE 212, and MATH 125
+
+**Co-requisite courses**: None
+
+**Overview**: A study of the theory, run-time structure, and implementation of selected non-procedural programming languages. Languages will be selected from the domains of functional, and logic-based languages
+
+**Previous textbook(s)**:
+  
+**Syllabus**: 
+   * [Winter 2014](https://sites.ualberta.ca/~jhoover/325/Syllabus/325-syllabus.htm)
+
+**Recent Professors**: 
+   * [Martin Muller](http://webdocs.cs.ualberta.ca/~mmueller/)
