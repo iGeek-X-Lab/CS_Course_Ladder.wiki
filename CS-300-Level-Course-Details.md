@@ -58,3 +58,20 @@ Each of the courses should include the following at minimum:
 
 **Recent Professors**: 
    * [Martin Muller](http://webdocs.cs.ualberta.ca/~mmueller/)
+
+### CMPUT 328 
+**Course Title**: Visual Recognition
+
+**Prerequisite courses**: CMPUT 115 or 175; one of MATH 100, 113, 114, 117, 134, 144, 154; MATH 125; STAT 141, 151 or 235
+
+**Co-requisite courses**: None
+
+**Overview**: Introduction to visual recognition to recognize objects and classify scenes or images automatically by a computer. Supervised and unsupervised machine learning principles and deep learning techniques will be utilized for visual recognition. Successful commercial systems based on visual recognition range from entertainment to serious scientific research: face detection and recognition on personal devices, social media
+
+**Previous textbook(s)**:
+  
+**Syllabus**: 
+
+**Recent Professors**: 
+   * [Nilanjan Jay](https://webdocs.cs.ualberta.ca/~nray1/)
+
